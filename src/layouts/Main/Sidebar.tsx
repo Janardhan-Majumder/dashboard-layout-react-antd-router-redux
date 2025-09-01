@@ -48,7 +48,7 @@ const Sidebar = () => {
               size={70}
               shape="square"
               icon={
-                <img className="w-full" src={"/images/profile.jpg"} alt="" />
+                <img className="w-full" src={"/statics/profile.jpg"} alt="" />
               }
             />
             <h4 className="text-sm font-semibold mt-3">{user?.name}</h4>
@@ -66,12 +66,16 @@ const Sidebar = () => {
                         }));
                       }}
                       className={cn(
-                        "outline-none text-[#373643] w-full pl-5 pr-4 py-3 flex items-center justify-between gap-3 2xl:text-lg transition-all rounded-lg group",
+                        "hover:text-primary hover:bg-primary/5 outline-none text-[#373643] w-full pl-5 pr-4 py-3 flex items-center justify-between gap-3 2xl:text-lg transition-all rounded-lg group",
                         {
-                          "text-primary":
+                          "text-primary bg-primary/5":
                             name !== openNome?.name &&
                             location.pathname.includes(rootPath as string) &&
                             openNome.name,
+                          "text-primary":
+                            name === openNome?.name ||
+                            (location.pathname.includes(rootPath as string) &&
+                              !openNome.name),
                         }
                       )}
                     >

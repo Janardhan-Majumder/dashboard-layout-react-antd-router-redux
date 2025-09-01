@@ -104,7 +104,7 @@ const Settings = () => {
               )}
             >
               <img
-                src={imageUrl || "/images/demo.png"}
+                src={imageUrl || "/statics/demo.png"}
                 alt=""
                 className="w-full h-full object-center"
               />

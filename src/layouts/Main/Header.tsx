@@ -42,7 +42,7 @@ const Header = () => {
       <div className="w-full flex justify-between items-center px-[32px] relative max-w-[1920px] mx-auto">
         <div className="h-20">
           <img
-            src={"/images/logo.svg"}
+            src={"/statics/logo.svg"}
             alt=""
             className="w-full h-full object-cover"
           />
@@ -77,8 +77,8 @@ const Header = () => {
               size={50}
               icon={
                 <img
-                  src={"/images/profile.jpg"}
-                  // src={ "/images/demo.png"}
+                  src={"/statics/profile.jpg"}
+                  // src={ "/statics/demo.png"}
                   alt=""
                   className="w-full h-full object-cover"
                 />
